@@ -1,0 +1,257 @@
+/* === styles.css (cleaned & ready) === */
+
+
+body {
+  background-image: url("images/cyber.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  min-height: 100vh;
+  margin: 0;
+  font-family: Arial, sans-serif;
+  color: white;
+}
+
+/* Page header / nav */
+.navbar {
+  background-color: rgba(0,0,0,0.7);
+  padding: 10px;
+  text-align: center;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+}
+
+.nav-link {
+  color: white;
+  margin: 0 15px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: color 0.25s;
+}
+
+.nav-link:hover,
+.nav-link:focus {
+  color: #ffcc00;
+  outline: none;
+}
+
+/* Add padding below the fixed nav so content isn’t hidden under it.
+   Use <main class="content">...</main> in your HTML or keep .page-content with top margin. */
+.content,
+.page-content {
+  padding-top: 70px; /* room for fixed navbar */
+}
+
+/* Central page content card */
+.page-content {
+  text-align: center;
+  background-color: rgba(0, 0, 0, 0.55);
+  padding: 50px;
+  border-radius: 10px;
+  max-width: 900px;
+  margin: 80px auto 50px; /* pushes content below fixed nav */
+}
+
+/* Typographic tweaks */
+h1, h2, h3 {
+  margin: 0 0 16px;
+}
+
+/* Responsive adjustments */
+@media (max-width: 600px) {
+  .page-content {
+    padding: 20px;
+    margin: 70px 16px;
+  }
+
+  h1 {
+    font-size: 2em;
+  }
+}
+
+/* Social links */
+.social-links {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.social-links a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  transition: color 0.25s;
+}
+
+.social-links a:hover,
+.social-links a:focus {
+  color: #ffcc00;
+  outline: none;
+}
+
+/* Social icon */
+.social-icon {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  transition: transform 0.3s, box-shadow 0.3s;
+  display: inline-block;
+  vertical-align: middle;
+  margin-right: 8px;
+}
+
+.social-icon:hover,
+.social-icon:focus {
+  transform: scale(1.08);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.35);
+  outline: none;
+}
+
+/* Skills section */
+.skills {
+  text-align: center;
+  margin-top: 40px;
+  padding: 0 1rem;
+}
+
+.skills h2 {
+  font-size: 28px;
+  margin-bottom: 20px;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  color: white;
+}
+
+/* Skill grid */
+.skill-icons ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 18px;
+  justify-items: center;
+  align-items: start;
+}
+
+/* Skill card */
+.skill-item figure {
+  margin: 0;
+  text-align: center;
+  background: #f8f8f8;
+  padding: 14px;
+  border-radius: 12px;
+  width: 100%;
+  max-width: 220px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.06);
+  transition: transform 0.18s ease, box-shadow 0.18s ease;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.skill-img {
+  width: 64px;
+  height: 64px;
+  object-fit: contain;
+  display: block;
+  margin-bottom: 10px;
+}
+
+.skill-item figcaption {
+  font-weight: 600;
+  font-size: 14px;
+  color: #333;
+}
+
+/* Hover for skill cards */
+.skill-item figure:hover,
+.skill-item figure:focus {
+  transform: translateY(-6px);
+  box-shadow: 0 8px 24px rgba(0,0,0,0.10);
+  outline: none;
+}
+
+/* Small screens for skill icons */
+@media (max-width: 480px) {
+  .skill-img {
+    width: 48px;
+    height: 48px;
+  }
+  .skill-item figure {
+    padding: 10px;
+  }
+}
+
+/* Project card styles */
+.project-card {
+  background: #f8f8f8;
+  padding: 20px;
+  margin-bottom: 20px;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  text-align: center;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  color: #111;
+}
+
+.project-card:hover,
+.project-card:focus {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 14px rgba(0,0,0,0.15);
+  outline: none;
+}
+
+.project-card h2 {
+  margin-bottom: 10px;
+  color: #333;
+}
+
+.project-card p {
+  color: #222;
+  margin: 5px 0;
+  line-height: 1.4;
+}
+
+.project-img {
+  width: 100%;
+  max-width: 300px;
+  display: block;
+  margin: 10px auto;
+  border-radius: 8px;
+}
+
+/* Back link */
+.back-link {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 10px 15px;
+  background-color: #333;
+  color: #fff;
+  border-radius: 5px;
+  text-decoration: none;
+}
+
+.back-link:hover,
+.back-link:focus {
+  background-color: #555;
+  outline: none;
+}
+
+/* Footer */
+.footer {
+  margin-top: 30px;
+  color: #ddd;
+  font-size: 0.95rem;
+}
+
+/* Accessibility: focus styles for keyboard users */
+a:focus {
+  outline: 3px solid rgba(255,204,0,0.35);
+  outline-offset: 3px;
+}
